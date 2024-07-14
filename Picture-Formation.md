@@ -49,7 +49,7 @@ The *creation* and *integration* of [proximal stimuli](#proximal-stimuli) within
 
 1. The spatiotemporal [articulation](#articulation) of the stimuli comprises the authorial intended cogntion of [fission](#fission), [fusion](#fusion), and subsequent decomposition of [form perception](#form-perception), [form quality](#form-quality), and relationships between forms.
 2. The spatiotemporal articulation of the stimuli is constructed and arranged with the idealized goal of a maximal probability that the audience-reader shall decode the spatiotemporal articulation of the stimuli as closely as possible with respect to the authorial intended cognition.
-3. The cognitive effects of this encoded proximal stimuli are ideally demarcated from the [distal stimuli](#distal-stimuli) of the picture as an object in order to achieve a [pictorial constancy](#pictorial-constancy).
+3. The cognitive effects of this encoded proximal stimuli are ideally demarcated from the [distal stimuli](#distal-stimuli) of the picture in a physically realized form, in order to separate additional stimuli manipulations with the goal of an authorially driven [pictorial constancy](#pictorial-constancy).
 
 An appropriately formed spatiotemporal articulation of the stimuli maximizes the probability of correctly [inferred](#inferred) and authorially intended cognitive forms, ordering (EG: [Opaque](#opaque), transparent, translucent, etc.), and relationships (EG: [Closure](#closure), [visual closure](#visual-closure)).
 
