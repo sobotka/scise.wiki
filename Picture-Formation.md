@@ -47,6 +47,17 @@ The phenomenon in which an object or its properties (e.g., size, shape, color) a
 ## Pictorial Constancy
 A state of [perceptual constancy](#perceptual-constancy) of the pictorial [proximal stimuli](#proximal-stimuli) manifested in a [presentation](#presentation) as a physically realized object of [distal stimuli](#distal-stimuli). A pictorial depiction's [proximal stimuli](#proximal-stimuli) encoding as experienced, is *always* enmeshed with a [presentation](#presentation) *as* a [distal stimuli](#distal-stimuli).
 
+Influences on lower order cognitive Pictorial Constancy include but are not limited to: 
+* [Spatial Frequency](#spatial-frequency) of the picture's presentation as a [distal stimuli](#distal-stimuli) object.
+* The surrounding stimuli that influences the [proximal stimuli](#proximal-stimuli).
+* Etc.
+
+## Picture
+A fully qualified picture [encoding](#encoding) shall be considered:
+1. The constant [proximal stimuli] encoding of an implicit [spatial frequency](#spatial-frequency).
+2. The constant [distal stimuli](#distal-stimuli) transformed encoding of the proximal stimuli.
+3. The constant [presentation](#presentation) context.
+
 ## Picture Formation
 The *creation* and *integration* of [proximal stimuli](#proximal-stimuli) within a stimuli specification [encoding](#encoding), to be [presented](#presented) as a [distal stimuli](#distal-stimuli) object. Where:
 
@@ -65,6 +76,9 @@ The way in which materials are set before an individual, often for the purpose o
 
 ## [Proximal Stimuli](https://dictionary.apa.org/proximal-stimulus)
 The physical energy from a stimulus as it directly stimulates a sense organ or receptor, in contrast to the [distal stimulus](#distal-stimulus) in the actual environment. In reading, for example, the distal stimulus is the printed page of a book, whereas the proximal stimulus is the light energy reflected by the page that stimulates the photoreceptors of the retina.
+
+## [Spatial Frequency]()
+The number of repeating elements in a pattern per unit distance. In a simple pattern of alternating black and white vertical bars (an example of a square-wave grating), the spatial frequency is the number of pairs of black and white bars per degree of visual angle, usually expressed as cycles per degree (cpd). See also [contrast sensitivity](https://dictionary.apa.org/contrast-sensitivity).
 
 ## [Spatiotemporal](https://www.merriam-webster.com/dictionary/spatiotemporal)
 Having both [spatial](https://www.merriam-webster.com/dictionary/spatial) and temporal qualities.
