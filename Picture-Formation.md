@@ -71,7 +71,7 @@ The *creation* and *integration* of [proximal stimuli](#proximal-stimuli) within
     3. *Relationships* (EG: [Closure](#closure), [visual closure](#visual-closure)).
 3. The cognitive effects of the encoded [proximal stimuli](#proximal-stimuli), and *implicit* [spatial frequency](#spatial-frequency), are demarcated from the [distal stimuli](#distal-stimuli) of the picture [presentation](#presentation). This demarcation facilitates additional stimuli manipulations that strive toward a goal of an authorially driven [pictorial constancy](#pictorial-constancy) within varying [presentations](#presentation).
 
-Components that may be involved in Picture Formation to create a Picture Encoding may include, but are not limited to:
+Ingredients that may be involved in a Picture Formation's recipe may include, but are not limited to:
 * Colourimetric and non-colourimetric encodings from electrical camera sensors or computer model engines.
 * Generalized electromagnetic encodings such as spectral measurements.
 * Alternative energy encodings.
