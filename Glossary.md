@@ -29,7 +29,10 @@ The *creation* and *integration* of [proximal stimuli](#proximal-stimuli) within
 1. The spatiotemporal [articulation](#articulation) of the stimuli comprises the authorial intended cogntion of fissioning and decomposition of forms and relationships of forms.
 2. The spatiotemporal articulation of the stimuli is constructed and arranged with the idealized goal of a maximal probability that the audience-reader shall decode the spatiotemporal articulation of the stimuli as closely as possible with respect to the authorial intended cognition.
 
-An appropriately formed spatiotemporal articulation of the stimuli maximizes the probability of correctly inferred, and authorially intended, cognitive forms, ordering (EG: [Opaque](#opaque), transparent, translucent, etc.), and relationships (EG: [Closure](#closure)).
+An appropriately formed spatiotemporal articulation of the stimuli maximizes the probability of correctly inferred, and authorially intended, cognitive forms, ordering (EG: [Opaque](#opaque), transparent, translucent, etc.), and relationships (EG: [Closure](#closure), [visual closure](#visual-closure)).
 
 ## [Proximal Stimuli](https://dictionary.apa.org/proximal-stimulus)
 The physical energy from a stimulus as it directly stimulates a sense organ or receptor, in contrast to the [distal stimulus](https://dictionary.apa.org/distal-stimulus) in the actual environment. In reading, for example, the distal stimulus is the printed page of a book, whereas the proximal stimulus is the light energy reflected by the page that stimulates the photoreceptors of the retina.
+
+## [Visual Closure](https://dictionary.apa.org/law-of-constancy)
+The ability to identify a familiar object from an incomplete visual presentation.
