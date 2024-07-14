@@ -1,4 +1,6 @@
-# Glossary
+# Picture Formation Definition
+
+In order to adequately describe what [Picture Formation](#picture-formation) is, some surrounding terms and concepts are a prerequisite. This page gathers up some of these adjacent terms and concepts to flesh out a formal definition.
 
 ## [Articulation](https://dictionary.apa.org/articulation)
 In Gestalt psychology, the level of complexity within a structure.
