@@ -42,16 +42,14 @@ Unable to transmit light: neither transparent nor translucent.
 The phenomenon in which an object or its properties (e.g., size, shape, color) appear unchanged despite variations in the stimulus itself or in the external conditions of observation, such as object orientation or level of illumination. Examples of perceptual constancy include [brightness constancy](https://dictionary.apa.org/brightness-constancy), [color constancy](https://dictionary.apa.org/color-constancy), [shape constancy](https://dictionary.apa.org/shape-constancy), and [size constancy](https://dictionary.apa.org/size-constancy).
 
 ## Pictorial Constancy
-The state of [perceptual constancy](#perceptual-constancy) of the pictorial [proximal stimuli](#proximal-stimuli) in relation to the presentation of the [proximal stimuli](#proximal-stimuli) as a physically realized object as [distal stimuli](#distal-stimuli).
+A state of [perceptual constancy](#perceptual-constancy) of the pictorial [proximal stimuli](#proximal-stimuli) in relation to the presentation of the [proximal stimuli](#proximal-stimuli) as a physically realized object as [distal stimuli](#distal-stimuli).
 
 ## Picture Formation
 The *creation* and *integration* of [proximal stimuli](#proximal-stimuli) within a stimuli specification [encoding](#encoding). Where:
 
 1. The spatiotemporal [articulation](#articulation) of the stimuli comprises the authorial intended cogntion of [fission](#fission), [fusion](#fusion), and subsequent decomposition of [form perception](#form-perception), [form quality](#form-quality), and relationships between forms.
-2. The spatiotemporal articulation of the stimuli is constructed and arranged with the idealized goal of a maximal probability that the audience-reader shall decode the spatiotemporal articulation of the stimuli as closely as possible with respect to the authorial intended cognition.
+2. The spatiotemporal articulation of the stimuli is constructed and arranged with the idealized goal of a maximal probability that the audience-reader shall decode the spatiotemporal articulation of the stimuli as closely as possible with respect to the authorial intended cognition. An appropriately formed spatiotemporal articulation of the stimuli maximizes the probability of correctly [inferred](#inferred) and authorially intended cognitive *forms*, *ordering* (EG: [Opaque](#opaque), transparent, translucent, etc.), and *relationships* (EG: [Closure](#closure), [visual closure](#visual-closure)).
 3. The cognitive effects of this encoded proximal stimuli are ideally demarcated from the [distal stimuli](#distal-stimuli) of the picture in a physically realized form, in order to separate additional stimuli manipulations with the goal of an authorially driven [pictorial constancy](#pictorial-constancy).
-
-An appropriately formed spatiotemporal articulation of the stimuli maximizes the probability of correctly [inferred](#inferred) and authorially intended cognitive forms, ordering (EG: [Opaque](#opaque), transparent, translucent, etc.), and relationships (EG: [Closure](#closure), [visual closure](#visual-closure)).
 
 ## [Proximal Stimuli](https://dictionary.apa.org/proximal-stimulus)
 The physical energy from a stimulus as it directly stimulates a sense organ or receptor, in contrast to the [distal stimulus](#distal-stimulus) in the actual environment. In reading, for example, the distal stimulus is the printed page of a book, whereas the proximal stimulus is the light energy reflected by the page that stimulates the photoreceptors of the retina.
