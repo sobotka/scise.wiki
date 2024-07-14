@@ -1,6 +1,6 @@
 # Picture Formation Definition
 
-In order to adequately describe what [Picture Formation](#picture-formation) is, some surrounding terms and concepts are a prerequisite. This page gathers up some of these adjacent terms and concepts to flesh out a formal definition. Links to the American Psychological Association terms are included in the headings.
+In order to adequately describe what [Picture Formation](#picture-formation) is, some surrounding terms and concepts are a prerequisite. This page gathers up some of these adjacent terms and concepts to flesh out a formal definition. Links to the American Psychological Association terms are included in the headings. This also attempts to demarcate the pictorial depiction as [proximal stimuli](#proximal-stimuli) from the physical manifestation as [distal stimuli](#distal-stimuli), in order to separate transformations that relate to [Pictorial Constancy](#pictorial-constancy).
 
 ## [Articulation](https://dictionary.apa.org/articulation)
 In Gestalt psychology, the level of complexity within a structure.
