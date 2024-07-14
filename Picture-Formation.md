@@ -35,6 +35,9 @@ An entire perceptual configuration (from German: “shape,” “configuration,�
 ## [Inferred](https://dictionary.apa.org/inference)
 A [conclusion](https://dictionary.apa.org/conclusion) deduced from an earlier premise or premises according to valid [rules of inference](https://dictionary.apa.org/rules-of-inference), or the process of drawing such a conclusion. Some hold that an inference, as contrasted with a mere conclusion, requires that the person making it actually believe that the inference and the premises from which it is drawn are true. Also called logical inference.
 
+## [Intention](https://dictionary.apa.org/intention)
+Any directedness in one’s thoughts or behaviors, whether or not this involves conscious decision making.
+
 ## [Opaque](https://dictionary.apa.org/opaque)
 Unable to transmit light: neither transparent nor translucent.
 
@@ -47,7 +50,7 @@ A state of [perceptual constancy](#perceptual-constancy) of the pictorial [proxi
 ## Picture Formation
 The *creation* and *integration* of [proximal stimuli](#proximal-stimuli) within a stimuli specification [encoding](#encoding). Where:
 
-1. The spatiotemporal [articulation](#articulation) of the stimuli comprises the authorial intended cogntion of [fission](#fission), [fusion](#fusion), and subsequent decomposition of [form perception](#form-perception), [form quality](#form-quality), and relationships between forms.
+1. The spatiotemporal [articulation](#articulation) of the stimuli comprises the authorial [intended](#intention) lower order cognition of [fission](#fission), [fusion](#fusion), and subsequent decomposition of [form perception](#form-perception), [form quality](#form-quality), and relationships between forms.
 2. The spatiotemporal articulation of the stimuli is constructed and arranged with the idealized goal of a maximal probability that the audience-reader shall decode the spatiotemporal articulation of the stimuli as closely as possible with respect to the authorial intended cognition. An appropriately formed spatiotemporal articulation of the stimuli maximizes the probability of correctly [inferred](#inferred) and authorially intended cognitive *forms*, *ordering* (EG: [Opaque](#opaque), transparent, translucent, etc.), and *relationships* (EG: [Closure](#closure), [visual closure](#visual-closure)).
 3. The cognitive effects of this encoded proximal stimuli are demarcated from the [distal stimuli](#distal-stimuli) of the picture [presentation](#presentation) in a physically realized form. This demarcation facilitates additional stimuli manipulations that strive toward a goal of an authorially driven [pictorial constancy](#pictorial-constancy) within varied [presentations](#presentation).
 
