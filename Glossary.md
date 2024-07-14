@@ -21,6 +21,9 @@ The blending into a unified whole of two or more components or elements. This ge
 ## [Gestalt](https://dictionary.apa.org/gestalt)
 An entire perceptual configuration (from German: “shape,” “configuration,” “totality,” “form”), made up of elements that are integrated and interactive in such a way as to confer properties on the whole configuration that are not possessed by the individual elements. See [perceptual organization](https://dictionary.apa.org/perceptual-organization). See also [gestalt principles of organization](https://dictionary.apa.org/gestalt-principles-of-organization); [Gestalt psychology](https://dictionary.apa.org/gestalt-psychology).
 
+## [Inferred](https://dictionary.apa.org/inference)
+A [conclusion](https://dictionary.apa.org/conclusion) deduced from an earlier premise or premises according to valid [rules of inference](https://dictionary.apa.org/rules-of-inference), or the process of drawing such a conclusion. Some hold that an inference, as contrasted with a mere conclusion, requires that the person making it actually believe that the inference and the premises from which it is drawn are true. Also called logical inference.
+
 ## [Opaque](https://dictionary.apa.org/opaque)
 Unable to transmit light: neither transparent nor translucent.
 
