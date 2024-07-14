@@ -12,7 +12,7 @@ One of the [Gestalt principles of organization](https://dictionary.apa.org/gesta
 An individual percept, idea, memory, or the like.
 
 ## [Distal Stimuli](https://dictionary.apa.org/distal-stimulus)
-In perception, the actual object in the environment that stimulates or acts on a sense organ. Compare [proximal stimulus](#proximal-stimuli).
+In perception, the actual object in the environment that stimulates or acts on a sense organ. Compare [proximal stimulus](#proximal-stimuli). In reading, for example, the distal stimulus is the printed page of a book, whereas the proximal stimulus is the light energy reflected by the page that stimulates the photoreceptors of the retina.
 
 ## [Encoding](https://dictionary.apa.org/encoding)
 In communications, the conversion of messages or data into codes or signals capable of being carried by a communication channel.
@@ -45,7 +45,7 @@ Unable to transmit light: neither transparent nor translucent.
 The phenomenon in which an object or its properties (e.g., size, shape, color) appear unchanged despite variations in the stimulus itself or in the external conditions of observation, such as object orientation or level of illumination. Examples of perceptual constancy include [brightness constancy](https://dictionary.apa.org/brightness-constancy), [color constancy](https://dictionary.apa.org/color-constancy), [shape constancy](https://dictionary.apa.org/shape-constancy), and [size constancy](https://dictionary.apa.org/size-constancy).
 
 ## Pictorial Constancy
-A state of [perceptual constancy](#perceptual-constancy) of the pictorial [proximal stimuli](#proximal-stimuli) manifested in a [presentation](#presentation) as a physically realized object of [distal stimuli](#distal-stimuli).
+A state of [perceptual constancy](#perceptual-constancy) of the pictorial [proximal stimuli](#proximal-stimuli) manifested in a [presentation](#presentation) as a physically realized object of [distal stimuli](#distal-stimuli). A pictorial depiction [proximal stimuli](#proximal-stimuli) encoding as experienced is *always* enmeshed with a [presentation](#presentation) *as* a [distal stimuli](#distal-stimuli).
 
 ## Picture Formation
 The *creation* and *integration* of [proximal stimuli](#proximal-stimuli) within a stimuli specification [encoding](#encoding), to be [presented](#presented) as a [distal stimuli](#distal-stimuli) object. Where:
