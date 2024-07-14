@@ -1,6 +1,6 @@
 # Picture Formation Definition
 
-In order to adequately describe what [Picture Formation](#picture-formation) is, some surrounding terms and concepts are a prerequisite. This page gathers up some of these adjacent terms and concepts to flesh out a formal definition.
+In order to adequately describe what [Picture Formation](#picture-formation) is, some surrounding terms and concepts are a prerequisite. This page gathers up some of these adjacent terms and concepts to flesh out a formal definition. Links to the American Psychological Association terms are included in the headings.
 
 ## [Articulation](https://dictionary.apa.org/articulation)
 In Gestalt psychology, the level of complexity within a structure.
@@ -10,6 +10,9 @@ One of the [Gestalt principles of organization](https://dictionary.apa.org/gesta
 
 ## [Cognition](https://dictionary.apa.org/cognition)
 An individual percept, idea, memory, or the like.
+
+## [Distal Stimuli](https://dictionary.apa.org/distal-stimulus)
+In perception, the actual object in the environment that stimulates or acts on a sense organ. Compare [proximal stimulus](https://dictionary.apa.org/proximal-stimulus).
 
 ## [Encoding](https://dictionary.apa.org/encoding)
 In communications, the conversion of messages or data into codes or signals capable of being carried by a communication channel.
@@ -43,7 +46,7 @@ The *creation* and *integration* of [proximal stimuli](#proximal-stimuli) within
 An appropriately formed spatiotemporal articulation of the stimuli maximizes the probability of correctly [inferred](#inferred) and authorially intended cognitive forms, ordering (EG: [Opaque](#opaque), transparent, translucent, etc.), and relationships (EG: [Closure](#closure), [visual closure](#visual-closure)).
 
 ## [Proximal Stimuli](https://dictionary.apa.org/proximal-stimulus)
-The physical energy from a stimulus as it directly stimulates a sense organ or receptor, in contrast to the [distal stimulus](https://dictionary.apa.org/distal-stimulus) in the actual environment. In reading, for example, the distal stimulus is the printed page of a book, whereas the proximal stimulus is the light energy reflected by the page that stimulates the photoreceptors of the retina.
+The physical energy from a stimulus as it directly stimulates a sense organ or receptor, in contrast to the [distal stimulus](#distal-stimulus) in the actual environment. In reading, for example, the distal stimulus is the printed page of a book, whereas the proximal stimulus is the light energy reflected by the page that stimulates the photoreceptors of the retina.
 
 ## [Visual Closure](https://dictionary.apa.org/law-of-constancy)
 The ability to identify a familiar object from an incomplete visual presentation.
