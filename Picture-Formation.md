@@ -54,6 +54,12 @@ The *creation* and *integration* of [proximal stimuli](#proximal-stimuli) within
 2. The [spatiotemporal](#spatiotemporal) [articulation](#articulation) of the stimuli is *created* and *arranged* with the idealized goal of a maximal probability that the [intended](#intention) audience-reader shall decode the [spatiotemporal](#spatiotemporal) [articulation](#articulation) of the stimuli as closely as possible with respect to the authorial [intended](#intention) cognition. An appropriately formed [spatiotemporal](#spatiotemporal) [articulation](#articulation) of the stimuli maximizes the probability of correctly [inferred](#inferred) and authorially intended cognitive *forms*, *ordering* (EG: [Opaque](#opaque), transparent, translucent, etc.), and *relationships* (EG: [Closure](#closure), [visual closure](#visual-closure)).
 3. The cognitive effects of the encoded [proximal stimuli](#proximal-stimuli) is demarcated from the [distal stimuli](#distal-stimuli) of the picture [presentation](#presentation) in a physically realized form. This demarcation facilitates additional stimuli manipulations that strive toward a goal of an authorially driven [pictorial constancy](#pictorial-constancy) within varied [presentations](#presentation).
 
+Components that may be involved in Picture Formation to create a Picture Encoding may include, but are not limited to:
+* Colourimetric and non-colourimetric encodings from electrical camera sensors or computer model engines.
+* Generalized electromagnetic encodings such as spectral measurements.
+* Alternative energy encodings.
+* Etc.
+
 ## [Presentation](https://dictionary.apa.org/presentation)
 The way in which materials are set before an individual, often for the purpose of learning or understanding.
 
