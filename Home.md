@@ -20,7 +20,7 @@ An entire perceptual configuration (from German: “shape,” “configuration,�
 
 ## Picture Formation
 The *creation* and *integration* of [proximal stimuli](#proximal-stimuli) within a stimui specification [encoding](#encoding), where:
-1. The spatiotemporal articulation (See [Gestalt](#gestalt)) of the stimuli comprises the authorial intended cogntion of fissioning and decomposition of forms and relationships of forms.
+1. The spatiotemporal [articulation](#articulation) of the stimuli comprises the authorial intended cogntion of fissioning and decomposition of forms and relationships of forms.
 2. The spatiotemporal articulation of the stimuli is constructed and arranged with the idealized goal of a maximal probability that the audience-reader shall decode the spatiotemporal articulation of the stimuli as closely as possible with respect to the authorial intended cognition.
 
 An appropriately formed spatiotemporal articulation of the stimuli maximizes the probability of correctly inferred, and authorially intended, cognitive forms and their cognitive ordering and relations.
