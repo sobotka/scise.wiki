@@ -50,8 +50,8 @@ A state of [perceptual constancy](#perceptual-constancy) of the pictorial [proxi
 ## Picture Formation
 The *creation* and *integration* of [proximal stimuli](#proximal-stimuli) within a stimuli specification [encoding](#encoding), to be [presented](#presented) as a [distal stimuli](#distal-stimuli) object. Where:
 
-1. The spatiotemporal [articulation](#articulation) of the stimuli comprises the authorial [intended](#intention) lower order cognition of [fission](#fission), [fusion](#fusion), and subsequent decomposition of [form perception](#form-perception), [form quality](#form-quality), and relationships between forms.
-2. The spatiotemporal articulation of the stimuli is constructed and arranged with the idealized goal of a maximal probability that the [intended](#intention) audience-reader shall decode the spatiotemporal articulation of the stimuli as closely as possible with respect to the authorial [intended](#intention) cognition. An appropriately formed spatiotemporal articulation of the stimuli maximizes the probability of correctly [inferred](#inferred) and authorially intended cognitive *forms*, *ordering* (EG: [Opaque](#opaque), transparent, translucent, etc.), and *relationships* (EG: [Closure](#closure), [visual closure](#visual-closure)).
+1. The [spatiotemporal](#spatiotemporal) [articulation](#articulation) of the stimuli comprises the authorial [intended](#intention) lower order cognition of [fission](#fission), [fusion](#fusion), and subsequent decomposition of [form perception](#form-perception), [form quality](#form-quality), and relationships between forms.
+2. The [spatiotemporal](#spatiotemporal) [articulation](#articulation) of the stimuli is *created* and *arranged* with the idealized goal of a maximal probability that the [intended](#intention) audience-reader shall decode the [spatiotemporal](#spatiotemporal) [articulation](#articulation) of the stimuli as closely as possible with respect to the authorial [intended](#intention) cognition. An appropriately formed [spatiotemporal](#spatiotemporal) [articulation](#articulation) of the stimuli maximizes the probability of correctly [inferred](#inferred) and authorially intended cognitive *forms*, *ordering* (EG: [Opaque](#opaque), transparent, translucent, etc.), and *relationships* (EG: [Closure](#closure), [visual closure](#visual-closure)).
 3. The cognitive effects of the encoded [proximal stimuli](#proximal-stimuli) is demarcated from the [distal stimuli](#distal-stimuli) of the picture [presentation](#presentation) in a physically realized form. This demarcation facilitates additional stimuli manipulations that strive toward a goal of an authorially driven [pictorial constancy](#pictorial-constancy) within varied [presentations](#presentation).
 
 ## [Presentation](https://dictionary.apa.org/presentation)
@@ -59,6 +59,9 @@ The way in which materials are set before an individual, often for the purpose o
 
 ## [Proximal Stimuli](https://dictionary.apa.org/proximal-stimulus)
 The physical energy from a stimulus as it directly stimulates a sense organ or receptor, in contrast to the [distal stimulus](#distal-stimulus) in the actual environment. In reading, for example, the distal stimulus is the printed page of a book, whereas the proximal stimulus is the light energy reflected by the page that stimulates the photoreceptors of the retina.
+
+## [Spatiotemporal](https://www.merriam-webster.com/dictionary/spatiotemporal)
+Having both [spatial](https://www.merriam-webster.com/dictionary/spatial) and temporal qualities.
 
 ## [Visual Closure](https://dictionary.apa.org/law-of-constancy)
 The ability to identify a familiar object from an incomplete visual presentation.
