@@ -12,7 +12,7 @@ One of the [Gestalt principles of organization](https://dictionary.apa.org/gesta
 An individual percept, idea, memory, or the like.
 
 ## [Distal Stimuli](https://dictionary.apa.org/distal-stimulus)
-In perception, the actual object in the environment that stimulates or acts on a sense organ. Compare [proximal stimulus](https://dictionary.apa.org/proximal-stimulus).
+In perception, the actual object in the environment that stimulates or acts on a sense organ. Compare [proximal stimulus](#proximal-stimuli).
 
 ## [Encoding](https://dictionary.apa.org/encoding)
 In communications, the conversion of messages or data into codes or signals capable of being carried by a communication channel.
