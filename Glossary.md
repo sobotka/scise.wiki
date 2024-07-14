@@ -3,6 +3,9 @@
 ## [Articulation](https://dictionary.apa.org/articulation)
 In Gestalt psychology, the level of complexity within a structure.
 
+## [Closure](https://dictionary.apa.org/closure)
+One of the [Gestalt principles of organization](https://dictionary.apa.org/gestalt-principles-of-organization). It states that people tend to perceive incomplete forms (e.g., images, sounds) as complete, synthesizing the missing units so as to perceive the image or sound as a whole—in effect closing the gap in the incomplete forms to create complete forms. Also called law of closure; principle of closure. See also [auditory closure](https://dictionary.apa.org/auditory-closure); [goodness of configuration](https://dictionary.apa.org/goodness-of-configuration); [Prägnanz](https://dictionary.apa.org/pragnanz); [visual closure](https://dictionary.apa.org/visual-closure).
+
 ## [Cognition](https://dictionary.apa.org/cognition)
 An individual percept, idea, memory, or the like.
 
@@ -18,12 +21,15 @@ The blending into a unified whole of two or more components or elements. This ge
 ## [Gestalt](https://dictionary.apa.org/gestalt)
 An entire perceptual configuration (from German: “shape,” “configuration,” “totality,” “form”), made up of elements that are integrated and interactive in such a way as to confer properties on the whole configuration that are not possessed by the individual elements. See [perceptual organization](https://dictionary.apa.org/perceptual-organization). See also [gestalt principles of organization](https://dictionary.apa.org/gestalt-principles-of-organization); [Gestalt psychology](https://dictionary.apa.org/gestalt-psychology).
 
+## [Opaque](https://dictionary.apa.org/opaque)
+Unable to transmit light: neither transparent nor translucent.
+
 ## Picture Formation
 The *creation* and *integration* of [proximal stimuli](#proximal-stimuli) within a stimui specification [encoding](#encoding), where:
 1. The spatiotemporal [articulation](#articulation) of the stimuli comprises the authorial intended cogntion of fissioning and decomposition of forms and relationships of forms.
 2. The spatiotemporal articulation of the stimuli is constructed and arranged with the idealized goal of a maximal probability that the audience-reader shall decode the spatiotemporal articulation of the stimuli as closely as possible with respect to the authorial intended cognition.
 
-An appropriately formed spatiotemporal articulation of the stimuli maximizes the probability of correctly inferred, and authorially intended, cognitive forms and their cognitive ordering and relations.
+An appropriately formed spatiotemporal articulation of the stimuli maximizes the probability of correctly inferred, and authorially intended, cognitive forms, ordering (EG: [Opaque](#opaque), transparent, translucent, etc.), and relationships (EG: [Closure](#closure)).
 
 ## [Proximal Stimuli](https://dictionary.apa.org/proximal-stimulus)
 The physical energy from a stimulus as it directly stimulates a sense organ or receptor, in contrast to the [distal stimulus](https://dictionary.apa.org/distal-stimulus) in the actual environment. In reading, for example, the distal stimulus is the printed page of a book, whereas the proximal stimulus is the light energy reflected by the page that stimulates the photoreceptors of the retina.
