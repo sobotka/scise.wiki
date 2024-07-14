@@ -49,7 +49,7 @@ Unable to transmit light: neither transparent nor translucent.
 The phenomenon in which an object or its properties (e.g., size, shape, color) appear unchanged despite variations in the stimulus itself or in the external conditions of observation, such as object orientation or level of illumination. Examples of perceptual constancy include [brightness constancy](https://dictionary.apa.org/brightness-constancy), [color constancy](https://dictionary.apa.org/color-constancy), [shape constancy](https://dictionary.apa.org/shape-constancy), and [size constancy](https://dictionary.apa.org/size-constancy).
 
 ## Pictorial Constancy
-The phenomenon of [perceptual constancy](#perceptual-constancy) when applied to comparing *two differing presentations of a [picture](#picture).
+The phenomenon of [perceptual constancy](#perceptual-constancy) when applied to comparing *two or more differing* presentations of a [picture](#picture).
 
 A pictorial depiction's [proximal stimuli](#proximal-stimuli) encoding as experienced and the implicit or explicit [spatial frequency](#spatial-frequency) thereof, is *always* enmeshed with a [presentation](#presentation) *as* a [distal stimuli](#distal-stimuli) in relation to the [spatial frequency](#spatial-frequency) of the presentation.
 
