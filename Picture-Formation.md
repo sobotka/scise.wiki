@@ -68,7 +68,7 @@ The *creation* and *integration* of [proximal stimuli](#proximal-stimuli) within
 2. The [spatiotemporal](#spatiotemporal) [articulation](#articulation) of the stimuli is *created* and *arranged* with the idealized goal of a maximal probability that the [intended](#intention) audience-reader shall decode the [spatiotemporal](#spatiotemporal) [articulation](#articulation) of the stimuli as closely as possible with respect to the authorial [intended](#intention) cognition. An appropriately formed [spatiotemporal](#spatiotemporal) [articulation](#articulation) of the stimuli maximizes the probability of correctly [inferred](#inferred) and authorially intended cognitive:
     1. *Forms*
     2. *Ordering* (EG: [Opaque](#opaque), transparent, translucent, etc.)
-    3. *Relationships* (EG: [Closure](#closure), [visual closure](#visual-closure)).
+    3. *Relationships* (EG: [Closure](#closure), [visual closure](#visual-closure))
 3. The cognitive effects of the encoded [proximal stimuli](#proximal-stimuli), and *implicit* [spatial frequency](#spatial-frequency), are demarcated from the [distal stimuli](#distal-stimuli) of the picture [presentation](#presentation). This demarcation facilitates additional stimuli manipulations that strive toward a goal of an authorially driven [pictorial constancy](#pictorial-constancy) within varying [presentations](#presentation).
 
 Ingredients that may be involved in a Picture Formation's recipe may include, but are not limited to:
