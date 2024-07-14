@@ -48,11 +48,11 @@ The phenomenon in which an object or its properties (e.g., size, shape, color) a
 A state of [perceptual constancy](#perceptual-constancy) of the pictorial [proximal stimuli](#proximal-stimuli) manifested in a [presentation](#presentation) as a physically realized object of [distal stimuli](#distal-stimuli).
 
 ## Picture Formation
-The *creation* and *integration* of [proximal stimuli](#proximal-stimuli) within a stimuli specification [encoding](#encoding). Where:
+The *creation* and *integration* of [proximal stimuli](#proximal-stimuli) within a stimuli specification [encoding](#encoding), to be [presented](#presented) as a [distal stimuli](#distal-stimuli) object. Where:
 
 1. The spatiotemporal [articulation](#articulation) of the stimuli comprises the authorial [intended](#intention) lower order cognition of [fission](#fission), [fusion](#fusion), and subsequent decomposition of [form perception](#form-perception), [form quality](#form-quality), and relationships between forms.
 2. The spatiotemporal articulation of the stimuli is constructed and arranged with the idealized goal of a maximal probability that the audience-reader shall decode the spatiotemporal articulation of the stimuli as closely as possible with respect to the authorial intended cognition. An appropriately formed spatiotemporal articulation of the stimuli maximizes the probability of correctly [inferred](#inferred) and authorially intended cognitive *forms*, *ordering* (EG: [Opaque](#opaque), transparent, translucent, etc.), and *relationships* (EG: [Closure](#closure), [visual closure](#visual-closure)).
-3. The cognitive effects of this encoded proximal stimuli are demarcated from the [distal stimuli](#distal-stimuli) of the picture [presentation](#presentation) in a physically realized form. This demarcation facilitates additional stimuli manipulations that strive toward a goal of an authorially driven [pictorial constancy](#pictorial-constancy) within varied [presentations](#presentation).
+3. The cognitive effects of the encoded [proximal stimuli](#proximal-stimuli) is demarcated from the [distal stimuli](#distal-stimuli) of the picture [presentation](#presentation) in a physically realized form. This demarcation facilitates additional stimuli manipulations that strive toward a goal of an authorially driven [pictorial constancy](#pictorial-constancy) within varied [presentations](#presentation).
 
 ## [Presentation](https://dictionary.apa.org/presentation)
 The way in which materials are set before an individual, often for the purpose of learning or understanding.
