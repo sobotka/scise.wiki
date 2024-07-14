@@ -54,9 +54,9 @@ Influences on lower order cognitive Pictorial Constancy include but are not limi
 
 ## Picture
 A fully qualified picture [encoding](#encoding) shall be considered:
-1. The constant [proximal stimuli](#proximal-stimuli) encoding of an implicit [spatial frequency](#spatial-frequency).
-2. The constant [distal stimuli](#distal-stimuli) transformed encoding of the proximal stimuli.
-3. The constant [presentation](#presentation) context.
+1. The [proximal stimuli](#proximal-stimuli) encoding of an *implicit* or *explicit* [spatial frequency](#spatial-frequency).
+2. The [distal stimuli](#distal-stimuli) transformed encoding of the [proximal stimuli](#proximal-stimuli) of 1.
+3. The [presentation](#presentation) context governing 2.
 
 ## Picture Formation
 The *creation* and *integration* of [proximal stimuli](#proximal-stimuli) within a stimuli specification [encoding](#encoding), to be [presented](#presented) as a [distal stimuli](#distal-stimuli) object embedded in a broader [spatial frequency](#spatial-frequency). Where:
