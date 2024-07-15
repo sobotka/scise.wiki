@@ -4,7 +4,7 @@ This document outlines three broadly previously undefined terms:
 2. [Pictorial Constancy](#pictorial-constancy)
 3. [Picture](#picture) as it relates to pictorial depiction and encoding.
 
-In order to adequately describe what the meaning of the above terms are, some surrounding terms and concepts are a prerequisite. This page gathers up some of these adjacent terms and concepts to flesh out a formal definition. Links to the American Psychological Association terms are included in the headings. This also attempts to demarcate the pictorial depiction as [proximal stimuli](#proximal-stimuli) from the physical manifestation as [distal stimuli](#distal-stimuli) in relation to their respective [spatial frequencies](#spatial-frequency), in order to separate transformations that relate to [Pictorial Constancy](#pictorial-constancy).
+In order to adequately describe what the meaning of the above terms are, some surrounding terms and concepts are a prerequisite. This page gathers up some of these adjacent terms and concepts to flesh out a formal definition. Links to the American Psychological Association terms are included in the headings. This also attempts to demarcate the pictorial depiction as [distal stimuli](#distal-stimuli) with an implied [spatial frequency](#spatial-frequency), from the physical manifestation as [distal stimuli](#distal-stimuli) in relation to the explicit respective [spatial frequencies](#spatial-frequency), in order to separate transformations that relate to [Pictorial Constancy](#pictorial-constancy).
 
 ## [Articulation](https://dictionary.apa.org/articulation)
 In Gestalt psychology, the level of complexity within a structure.
@@ -51,25 +51,25 @@ The phenomenon in which an object or its properties (e.g., size, shape, color) a
 ## Pictorial Constancy
 The phenomenon of [perceptual constancy](#perceptual-constancy) when applied to comparing *two or more differing* presentations of a [picture](#picture).
 
-A pictorial depiction's [proximal stimuli](#proximal-stimuli) encoding as experienced and the implicit or explicit [spatial frequency](#spatial-frequency) thereof, is *always* enmeshed with a [presentation](#presentation) *as* a [distal stimuli](#distal-stimuli) in relation to the [spatial frequency](#spatial-frequency) of the presentation.
+A pictorial depiction's [distal stimuli](#distal-stimuli) encoding as experienced and the implicit or explicit [spatial frequency](#spatial-frequency) thereof, is *always* enmeshed with a [presentation](#presentation) *as* a [distal stimuli](#distal-stimuli) in relation to the [spatial frequency](#spatial-frequency) of the presentation.
 
 ## Picture
 A fully qualified picture [encoding](#encoding) shall be considered, either implicitly or explicitly:
-1. A [proximal stimuli](#proximal-stimuli) encoding of an *implicit* or *explicit* [spatial frequency](#spatial-frequency).
-2. A [distal stimuli](#distal-stimuli) encoding of the transformed [proximal stimuli](#proximal-stimuli) of 1.
+1. A [distal stimuli](#distal-stimuli) encoding of an *implicit* or *explicit* [spatial frequency](#spatial-frequency).
+2. A [distal stimuli](#distal-stimuli) encoding of the transformed [distal stimuli](#distal-stimuli) of 1.
 3. A [presentation](#presentation) context governing 2.
 
-For all intents and purposes, it is prudent to assume that *all* Picture encodings are of a [distal stimuli](#distal-stimuli) nature with an explicit or implicit [presentation](#presentation) context. It can be of significant utility however, to separate the implicit or explicit [distal stimuli](#distal-stimuli) encoding from the implicit or explicit [spatial frequency](#spatial-frequency) context. Only when explicitly demarcating the [proximal stimuli](#proximal-stimuli) and the implicit [spatial frequency](#spatial-frequency) relation of the Picture encoding, does fine grained control over the [presentation](#presentation) transformation stimuli become possible. 
+For all intents and purposes, it is prudent to assume that *all* Picture encodings are of a [distal stimuli](#distal-stimuli) nature with an explicit or implicit [presentation](#presentation) context. It can be of significant utility however, to separate the implicit or explicit [distal stimuli](#distal-stimuli) encoding from the implicit or explicit [spatial frequency](#spatial-frequency) context. Only when explicitly demarcating the [distal stimuli](#distal-stimuli) states, and the implicit [spatial frequency](#spatial-frequency) relation of the Picture encoding, does fine grained control over the [presentation](#presentation) transformation stimuli become possible, and form an invariant [proximal stimuli](#proximal-stimuli). 
 
 ## Picture Formation
-The *creation* and *integration* of [proximal stimuli](#proximal-stimuli) within a stimuli specification [encoding](#encoding), to be [presented](#presented) as a [distal stimuli](#distal-stimuli) object embedded in a broader [spatial frequency](#spatial-frequency). Where:
+The *creation* and *integration* of [distal stimuli](#distal-stimuli) within a stimuli specification [encoding](#encoding), to be [presented](#presented) as a uniquely transformed [distal stimuli](#distal-stimuli) object embedded in a broader [spatial frequency](#spatial-frequency). Where:
 
 1. The [spatiotemporal](#spatiotemporal) [articulation](#articulation) of the stimuli comprises the authorial [intended](#intention) lower order cognition of [fission](#fission), [fusion](#fusion), and subsequent decomposition of [form perception](#form-perception), [form quality](#form-quality), and relationships between forms.
 2. The [spatiotemporal](#spatiotemporal) [articulation](#articulation) of the stimuli is *created* and *arranged* with the idealized goal of a maximal probability that the [intended](#intention) audience-reader shall decode the [spatiotemporal](#spatiotemporal) [articulation](#articulation) of the stimuli as closely as possible with respect to the authorial [intended](#intention) cognition. An appropriately formed [spatiotemporal](#spatiotemporal) [articulation](#articulation) of the stimuli maximizes the probability of correctly [inferred](#inferred) and authorially intended cognitive:
     1. *Forms*
     2. *Ordering* (EG: [Opaque](#opaque), transparent, translucent, etc.)
     3. *Relationships* (EG: [Closure](#closure), [visual closure](#visual-closure))
-3. The cognitive effects of the encoded [proximal stimuli](#proximal-stimuli), and *implicit* [spatial frequency](#spatial-frequency), are demarcated from the [distal stimuli](#distal-stimuli) of the picture [presentation](#presentation). This demarcation facilitates additional stimuli manipulations that strive toward a goal of an authorially driven [pictorial constancy](#pictorial-constancy) within varying [presentations](#presentation).
+3. The cognitive effects of the encoded [distal stimuli](#distal-stimuli), and *implicit* [spatial frequency](#spatial-frequency), are demarcated from the transformed [distal stimuli](#distal-stimuli) of the picture [presentation](#presentation). This demarcation facilitates additional stimuli manipulations that strive toward a goal of an authorially driven [pictorial constancy](#pictorial-constancy) within varying [presentations](#presentation), and an invariant (proximal stimuli)[proximal-stimuli].
 
 Ingredients that may be involved in a Picture Formation's recipe may include, but are not limited to:
 * Colourimetric and non-colourimetric encodings from electrical camera sensors or computer model engines.
