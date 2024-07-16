@@ -41,6 +41,11 @@ In communications, the conversion of messages or data into codes or signals capa
 ## [Fission](https://dictionary.apa.org/fission)
 In vision, the separation of visual stimuli into separate perceptual streams or visual forms. When two streams are perceived as one, [fusion](#fusion) is said to occur.
 
+| Picture | Possible Cognitive Fission |
+|:--:|:--:|
+|![Colour Compass - Base@0 8x](https://github.com/user-attachments/assets/ea855871-fd59-4d19-be24-405fa849673c)|![Colour Compass - Possible@0 8x](https://github.com/user-attachments/assets/f93a41b6-8876-4b23-b4bc-05f3fd083caf)|
+
+
 ## [Form Perception](https://dictionary.apa.org/form-perception)
 The process by which the component elements of an object are bound together and perceived as a coherent entity that stands apart from the background and from other objects.
 
