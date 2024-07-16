@@ -76,12 +76,12 @@ The phenomenon of [perceptual constancy](#perceptual-constancy) when applied to 
 A pictorial depiction's [distal stimuli](#distal-stimuli) encoding as experienced and the implicit or explicit [spatial frequency](#spatial-frequency) thereof, is *always* enmeshed with a [presentation](#presentation) *as* a [distal stimuli](#distal-stimuli) in relation to the [spatial frequency](#spatial-frequency) of the presentation.
 
 ## Picture
-A fully qualified picture [encoding](#encoding) shall be considered, either implicitly or explicitly:
-1. A [distal stimuli](#distal-stimuli) encoding of an *implicit* or *explicit* [spatial frequency](#spatial-frequency).
-2. A physically transformed [distal stimuli](#distal-stimuli) encoding [distal stimuli](#distal-stimuli) of 1, relative to the observer.
-3. A [presentation](#presentation) context, and potentially other relevant contributions to the [proximal stimuli](#proximal-stimuli) beyond the picture encoding, governing 2.
+A fully qualified picture [encoding](#encoding) shall always be considered, either implicitly or explicitly, as the cumulative effects of:
+1. The [distal stimuli](#distal-stimuli) encoding of an *implicit* or *explicit* [spatial frequency](#spatial-frequency).
+2. The physically transformed [distal stimuli](#distal-stimuli) encoding [distal stimuli](#distal-stimuli) of 1, relative to the observer.
+3. The [presentation](#presentation) context, and potentially other relevant contributions to the [proximal stimuli](#proximal-stimuli) beyond the picture encoding, governing 2.
 
-For all intents and purposes, it is prudent to assume that *all* Picture encodings are of a [distal stimuli](#distal-stimuli) nature with an explicit or implicit [presentation](#presentation) context. It can be of significant utility however, to separate the implicit or explicit [distal stimuli](#distal-stimuli) encoding from the implicit or explicit [spatial frequency](#spatial-frequency) context. Only when explicitly demarcating the [distal stimuli](#distal-stimuli) states, and the implicit [spatial frequency](#spatial-frequency) relation of the Picture encoding, does fine grained control over the [presentation](#presentation) transformation stimuli become possible, and form an invariant [proximal stimuli](#proximal-stimuli). 
+For all intents and purposes, it is prudent to assume that *all* Picture encodings are of a [distal stimuli](#distal-stimuli) nature, with an explicit or implicit [presentation](#presentation) context, and an implicit or explicit geometric transformation of the original picture encoding. It can be of significant utility however, to separate the implicit or explicit [distal stimuli](#distal-stimuli) encoding from the implicit or explicit [spatial frequency](#spatial-frequency) context that emerges from the geometric transformation relative to the observer. Only when explicitly demarcating the [distal stimuli](#distal-stimuli) transformation implicit or explicit assumptions, and the implicit [spatial frequency](#spatial-frequency) relation of the Picture encoding, can fine grained control over the [presentation](#presentation) transformation stimuli become possible, and form an invariant [proximal stimuli](#proximal-stimuli). 
 
 ## Picture Formation
 The *creation* and *integration* of [distal stimuli](#distal-stimuli) within a stimuli specification [encoding](#encoding), to be [presented](#presented) as a uniquely transformed [distal stimuli](#distal-stimuli) object embedded in a broader [spatial frequency](#spatial-frequency). Where:
