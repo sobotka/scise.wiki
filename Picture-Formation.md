@@ -119,3 +119,9 @@ Having both [spatial](https://www.merriam-webster.com/dictionary/spatial) and te
 
 ## [Visual Closure](https://dictionary.apa.org/law-of-constancy)
 The ability to identify a familiar object from an incomplete visual presentation.
+
+| Example of Closure |
+|:--:|
+|![Kanizsa Triangle - Base@0 8x](https://github.com/user-attachments/assets/10552f8b-a947-4526-82b1-ce6777c16887)|
+
+<sup>Based on Kanizsa G. Quasi-Perceptual Margins in Homogeneously Stimulated Fields. In: Petry S, Meyer GE, eds. The Perception of Illusory Contours. Springer New York; 1987:40-49. doi:[10.1007/978-1-4612-4760-9_4](https://doi.org/10.1007/978-1-4612-4760-9_4)<sup>
