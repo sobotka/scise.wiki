@@ -7,7 +7,14 @@ This document outlines three broadly previously undefined terms:
 In order to adequately describe what the meaning of the above terms are, some surrounding terms and concepts are a prerequisite. This page gathers up some of these adjacent terms and concepts to flesh out a formal definition. Links to the American Psychological Association terms are included in the headings. This also attempts to demarcate the pictorial depiction as [distal stimuli](#distal-stimuli) with an implied [spatial frequency](#spatial-frequency), from the physical manifestation as [distal stimuli](#distal-stimuli) in relation to the explicit respective [spatial frequencies](#spatial-frequency), in order to separate transformations that relate to [Pictorial Constancy](#pictorial-constancy).
 
 ## [Articulation](https://dictionary.apa.org/articulation)
-In Gestalt psychology, the level of complexity within a structure.
+In Gestalt psychology, the level of complexity within a structure. The spatiotemporal variegation within a visual field.
+
+The following demonstration is an example showcasing how identical colourimetric tristimuli of the disc-like forms across both pictorial depictions can lead to different cognitions of "colourfulness"<sup>1</sup>.
+| High Articulation |  Low Articulation |
+|:--:|:--:|
+|![High Articulation](https://github.com/user-attachments/assets/d8d8b655-9708-423c-bfce-b8a1ef747914)| ![Low Articulation](https://github.com/user-attachments/assets/72759424-c414-4a74-8e97-7085bea2491d)|
+
+<sup><sup>1</sup> Based on demonstrations from Faul F, Ekroll V, Wendt G. Color appearance: The limited role of chromatic surround variance in the “gamut expansion effect.” Journal of Vision. 2008;8(3):30. doi:[10.1167/8.3.30](https://doi.org/10.1167/8.3.30)<sup>
 
 ## [Closure](https://dictionary.apa.org/closure)
 One of the [Gestalt principles of organization](https://dictionary.apa.org/gestalt-principles-of-organization). It states that people tend to perceive incomplete forms (e.g., images, sounds) as complete, synthesizing the missing units so as to perceive the image or sound as a whole—in effect closing the gap in the incomplete forms to create complete forms. Also called law of closure; principle of closure. See also [auditory closure](https://dictionary.apa.org/auditory-closure); [goodness of configuration](https://dictionary.apa.org/goodness-of-configuration); [Prägnanz](https://dictionary.apa.org/pragnanz); [visual closure](https://dictionary.apa.org/visual-closure).
