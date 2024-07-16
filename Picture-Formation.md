@@ -76,7 +76,7 @@ The phenomenon of [perceptual constancy](#perceptual-constancy) when applied to 
 A pictorial depiction's [distal stimuli](#distal-stimuli) encoding as experienced and the implicit or explicit [spatial frequency](#spatial-frequency) thereof, is *always* enmeshed with a [presentation](#presentation) *as* a [distal stimuli](#distal-stimuli) in relation to the [spatial frequency](#spatial-frequency) of the presentation.
 
 ## Picture
-A fully qualified picture [encoding](#encoding) shall always be considered, either implicitly or explicitly, as the cumulative effects of:
+A fully qualified picture [encoding](#encoding) shall be considered, either implicitly or explicitly, as the cumulative effects of:
 1. The [distal stimuli](#distal-stimuli) encoding of an *implicit* or *explicit* [spatial frequency](#spatial-frequency).
 2. The physically transformed [distal stimuli](#distal-stimuli) encoding [distal stimuli](#distal-stimuli) of 1, relative to the observer.
 3. The [presentation](#presentation) context, and potentially other relevant contributions to the [proximal stimuli](#proximal-stimuli) beyond the picture encoding, governing 2.
