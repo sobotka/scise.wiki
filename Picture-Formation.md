@@ -29,7 +29,7 @@ One of the [Gestalt principles of organization](https://dictionary.apa.org/gesta
 An individual percept, idea, memory, or the like.
 
 ## [Distal Stimuli](https://dictionary.apa.org/distal-stimulus)
-In visual perception, the visual energy spatiotemporally located in the environment that stimulates or acts on the visual biological assembly. Compare against [proximal stimulus](#proximal-stimuli). For example in pictorial observation, the distal stimulus is the light energy directed from a picture, whereas the proximal stimulus is the light energy directed from the picture that stimulates the photoreceptors at the retina.
+In visual perception, the visual energy spatiotemporally located in the environment that stimulates or acts on the visual biological assembly. Compare against [proximal stimulus](#proximal-stimuli). For example in pictorial observation, the distal stimulus is the light energy directed from a picture, whereas the proximal stimulus is the light energy directed from the picture and transformed via retinal optics that stimulates the photoreceptors at the retina.
 
 | Distal vs Proximal Stimuli |
 |:--:|
@@ -105,7 +105,7 @@ Ingredients that may be involved in a Picture Formation's recipe may include, bu
 The way in which materials are set before an individual, often for the purpose of learning or understanding.
 
 ## [Proximal Stimuli](https://dictionary.apa.org/proximal-stimulus)
-The physical energy from a stimulus as it directly stimulates the visual system, in contrast to the [distal stimulus](#distal-stimulus) in the actual environment. For example in pictorial observation, the distal stimulus is the light energy directed from a picture, whereas the proximal stimulus is the light energy directed from the picture that stimulates the photoreceptors at the retina.
+The physical energy from a stimulus as it directly stimulates the visual system, in contrast to the [distal stimulus](#distal-stimulus) in the actual environment. For example in pictorial observation, the distal stimulus is the light energy directed from a picture, whereas the proximal stimulus is the light energy directed from the picture and transformed via retinal optics that stimulates the photoreceptors at the retina.
 
 | Distal vs Proximal Stimuli |
 |:--:|
