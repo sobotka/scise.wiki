@@ -23,7 +23,11 @@ One of the [Gestalt principles of organization](https://dictionary.apa.org/gesta
 An individual percept, idea, memory, or the like.
 
 ## [Distal Stimuli](https://dictionary.apa.org/distal-stimulus)
-In perception, the actual object in the environment that stimulates or acts on a sense organ. Compare [proximal stimulus](#proximal-stimuli). In reading, for example, the distal stimulus is the light energy directed from the printed page of a book, whereas the proximal stimulus is the light energy reflected by the page that stimulates the photoreceptors at the retina.
+In visual perception, the visual energy spatiotemporally located in the environment that stimulates or acts on the visual biological assembly. Compare against [proximal stimulus](#proximal-stimuli). For example in pictorial observation, the distal stimulus is the light energy directed from a picture, whereas the proximal stimulus is the light energy directed from the picture that stimulates the photoreceptors at the retina.
+
+| Distal vs Proximal Stimuli |
+|:--:|
+|![Distal vs Proximal@0 8x](https://github.com/user-attachments/assets/b361e60f-20ca-4ea2-80c5-2e33d7e9c02f)|
 
 ## [Encoding](https://dictionary.apa.org/encoding)
 In communications, the conversion of messages or data into codes or signals capable of being carried by a communication channel.
@@ -88,7 +92,11 @@ Ingredients that may be involved in a Picture Formation's recipe may include, bu
 The way in which materials are set before an individual, often for the purpose of learning or understanding.
 
 ## [Proximal Stimuli](https://dictionary.apa.org/proximal-stimulus)
-The physical energy from a stimulus as it directly stimulates a sense organ or receptor, in contrast to the [distal stimulus](#distal-stimulus) in the actual environment. In reading, for example, the distal stimulus is the light energy directed from the printed page of a book, whereas the proximal stimulus is the light energy reflected by the page that stimulates the photoreceptors at the retina.
+The physical energy from a stimulus as it directly stimulates the visual system, in contrast to the [distal stimulus](#distal-stimulus) in the actual environment. For example in pictorial observation, the distal stimulus is the light energy directed from a picture, whereas the proximal stimulus is the light energy directed from the picture that stimulates the photoreceptors at the retina.
+
+| Distal vs Proximal Stimuli |
+|:--:|
+|![Distal vs Proximal@0 8x](https://github.com/user-attachments/assets/b361e60f-20ca-4ea2-80c5-2e33d7e9c02f)|
 
 ## [Spatial Frequency]()
 The number of repeating elements in a pattern per unit distance. In a simple pattern of alternating black and white vertical bars (an example of a square-wave grating), the spatial frequency is the number of pairs of black and white bars per degree of visual angle, usually expressed as cycles per degree (cpd). See also [contrast sensitivity](https://dictionary.apa.org/contrast-sensitivity).
