@@ -78,8 +78,8 @@ A pictorial depiction's [distal stimuli](#distal-stimuli) encoding as experience
 ## Picture
 A fully qualified picture [encoding](#encoding) shall be considered, either implicitly or explicitly:
 1. A [distal stimuli](#distal-stimuli) encoding of an *implicit* or *explicit* [spatial frequency](#spatial-frequency).
-2. A [distal stimuli](#distal-stimuli) encoding of the transformed [distal stimuli](#distal-stimuli) of 1.
-3. A [presentation](#presentation) context governing 2.
+2. A [distal stimuli](#distal-stimuli) physically transformed encoding [distal stimuli](#distal-stimuli) of 1, relative to the observer.
+3. A [presentation](#presentation) context, and potentially other relevant contributions to the [proximal stimuli](#proximal-stimuli) beyond the picture encoding, governing 2.
 
 For all intents and purposes, it is prudent to assume that *all* Picture encodings are of a [distal stimuli](#distal-stimuli) nature with an explicit or implicit [presentation](#presentation) context. It can be of significant utility however, to separate the implicit or explicit [distal stimuli](#distal-stimuli) encoding from the implicit or explicit [spatial frequency](#spatial-frequency) context. Only when explicitly demarcating the [distal stimuli](#distal-stimuli) states, and the implicit [spatial frequency](#spatial-frequency) relation of the Picture encoding, does fine grained control over the [presentation](#presentation) transformation stimuli become possible, and form an invariant [proximal stimuli](#proximal-stimuli). 
 
