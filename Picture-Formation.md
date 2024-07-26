@@ -1,5 +1,5 @@
 # Picture Formation Definition
-This document outlines three broadly previously undefined terms:
+This document outlines three broadly previously undefined terms as used within the realm of pictorial depiction from camera sensor and computer generated model energy. To jump to the relevant sections, each of the three definitions are linked here:
 1. [Picture (Pictorial) Formation](#picture-formation)
 2. [Pictorial Constancy](#pictorial-constancy)
 3. [Picture](#picture) as it relates to pictorial depiction and encoding.
@@ -93,7 +93,7 @@ The *creation* and *integration* of [distal stimuli](#distal-stimuli) within a s
     1. *Forms*
     2. *Ordering* (EG: [Opaque](#opaque), transparent, translucent, etc.)
     3. *Relationships* (EG: [Closure](#closure), [visual closure](#visual-closure))
-3. The cognitive effects of the encoded [distal stimuli](#distal-stimuli), and *implicit* [spatial frequency](#spatial-frequency), are demarcated from the transformed [distal stimuli](#distal-stimuli) of the picture [presentation](#presentation). This demarcation facilitates additional stimuli manipulations that strive toward a goal of an authorially driven [pictorial constancy](#pictorial-constancy) within varying [presentations](#presentation), and an invariant (proximal stimuli)[proximal-stimuli].
+3. The cognitive effects of the encoded [distal stimuli](#distal-stimuli), and *implicit* [spatial frequency](#spatial-frequency), are demarcated from the transformed [distal stimuli](#distal-stimuli) of the picture [presentation](#presentation). This demarcation facilitates additional stimuli manipulations that strive toward a goal of an authorially driven [pictorial constancy](#pictorial-constancy) within varying [presentations](#presentation), and an invariant [proximal stimuli](proximal-stimuli).
 
 Ingredients that may be involved in a Picture Formation's recipe may include, but are not limited to:
 * Colourimetric and non-colourimetric encodings from electrical camera sensors or computer model engines.
@@ -113,6 +113,8 @@ The physical energy from a stimulus as it directly stimulates the visual system,
 
 ## [Spatial Frequency]()
 The number of repeating elements in a pattern per unit distance. In a simple pattern of alternating black and white vertical bars (an example of a square-wave grating), the spatial frequency is the number of pairs of black and white bars per degree of visual angle, usually expressed as cycles per degree (cpd). See also [contrast sensitivity](https://dictionary.apa.org/contrast-sensitivity).
+
+Spatial frequency as used in this document includes the spatial phase component.
 
 ## [Spatiotemporal](https://www.merriam-webster.com/dictionary/spatiotemporal)
 Having both [spatial](https://www.merriam-webster.com/dictionary/spatial) and temporal qualities.
