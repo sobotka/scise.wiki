@@ -4,6 +4,7 @@
 
 "Colour Management" orients around stimuli, and specifically, the wattages associated with stimuli. The CIE XYZ model orients itself around a base "Trichromatic Unit"<sup>1</sup>, as defined by Wright back in 1929:
 > This restriction, in effect, separates the two variables, luminosity and colour, so that each can be dealt with individually. When the coefficients add up to unity the colour equation is referred to as a unit trichromatic equation and the amount of colour represented by the equation is one trichromatic unit (one T. unit).
+
 This basic unit is defined relative to the emission strength of a specified set of three emitters, of a specified spectral composition. The basic unit "step size" is defined in terms of *relative luminance* increments. To this end, we can consider the zero chrominance point as a direct unit of radiometric energy, or wattage. As we increase the chrominance signal, we decrease the luminance signal, and both signals sum to the total wattage.
 
 As such, it is important to distinguish between *stimuli* and *colour*. The former is a physicalist model of radiometric energy, while the latter is a biologically oriented cognitive computation, likely anchored in probability and biological memory priors.
