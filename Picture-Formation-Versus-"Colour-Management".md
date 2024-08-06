@@ -1,6 +1,6 @@
 # What is "Colour Management"?
 
-"Colour Management" has nothing to do with colour.
+"Colour Management" shall be considered as distinct from colour.
 
 "Colour Management" orients around stimuli, and specifically, the wattages associated with stimuli. The CIE XYZ model orients itself around a base "Trichromatic Unit"<sup>1</sup>, as defined by Wright back in 1929:
 > This restriction, in effect, separates the two variables, luminosity and colour, so that each can be dealt with individually. When the coefficients add up to unity the colour equation is referred to as a unit trichromatic equation and the amount of colour represented by the equation is one trichromatic unit (one T. unit).
