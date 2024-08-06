@@ -6,6 +6,8 @@ This document outlines three broadly previously undefined terms as used within t
 
 In order to adequately describe what the meaning of the above terms are, some surrounding terms and concepts are a prerequisite. This page gathers up some of these adjacent terms and concepts to flesh out a formal definition. Links to the American Psychological Association terms are included in the headings. This also attempts to demarcate the pictorial depiction as [distal stimuli](#distal-stimuli) with an implied [spatial frequency](#spatial-frequency), from the physical manifestation as [distal stimuli](#distal-stimuli) in relation to the explicit respective [spatial frequencies](#spatial-frequency), in order to separate transformations that relate to [Pictorial Constancy](#pictorial-constancy).
 
+A page dedicated to the differences between "Picture Formation" and "Colour Management" can [be found here](https://github.com/sobotka/scise/wiki/Picture-Formation-Versus-%22Colour-Management%22).
+
 ## [Articulation](https://dictionary.apa.org/articulation)
 In Gestalt psychology, the level of complexity within a structure. The spatiotemporal variegation within a visual field.
 
