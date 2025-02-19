@@ -4,7 +4,7 @@ This document outlines three broadly previously undefined terms as used within t
 2. [Pictorial Constancy](#pictorial-constancy)
 3. [Picture](#picture) as it relates to pictorial depiction and encoding.
 
-In order to adequately describe what the meaning of the above terms are, some surrounding terms and concepts are a prerequisite. This page gathers up some of these adjacent terms and concepts to flesh out a formal definition. Links to the American Psychological Association terms are included in the headings. This also attempts to demarcate the pictorial depiction as [distal stimuli](#distal-stimuli) with an implied [spatial frequency](#spatial-frequency), from the physical manifestation as [distal stimuli](#distal-stimuli) in relation to the explicit respective [spatial frequencies](#spatial-frequency), in order to separate transformations that relate to [Pictorial Constancy](#pictorial-constancy).
+In order to adequately describe what the meaning of the above terms are, some surrounding terms and concepts are a prerequisite. [The Glossary](https://github.com/sobotka/scise/wiki/Glossary) gathers up some of these adjacent terms and concepts to flesh out a formal definition.
 
 A page dedicated to the differences between "Picture Formation" and "Colour Management" can [be found here](https://github.com/sobotka/scise/wiki/Picture-Formation-Versus-%22Colour-Management%22).
 
