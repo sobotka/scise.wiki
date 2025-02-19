@@ -1,5 +1,5 @@
 # Picture Formation Definition
-This document outlines three broadly previously undefined terms as used within the realm of pictorial depiction from camera sensor and computer generated model energy. To jump to the relevant sections, each of the three definitions are linked here:
+The documents within this repository attempt to outline three previously undefined terms as used within the realm of pictorial depiction from camera sensor and computer generated model energy. To jump to the relevant sections, each of the three definitions are linked here:
 1. [Picture (Pictorial) Formation](#picture-formation)
 2. [Pictorial Constancy](https://github.com/sobotka/scise/wiki/Glossary#pictorial-constancy)
 3. [Picture](https://github.com/sobotka/scise/wiki/Glossary#picture) as it relates to pictorial depiction and encoding.
