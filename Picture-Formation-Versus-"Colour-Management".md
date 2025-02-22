@@ -11,7 +11,7 @@ As such, it is important to distinguish between *stimuli* and *colour*. The form
 
 # Why Remove "Colour" from "Stimuli Management"?
 
-Given that the nature of visual cognition is an emerging and hotly contested surface, it is of significant utility to demarcate a distinction between the physicalist notions of stimuli and the cognized colour domain. There is fundamentally no way to "predict" how a cognition of colour will emerge from a discrete wattage measurement of visible electromagnetic radiation.
+Given that the nature of visual cognition is an emerging and hotly contested surface, it is of significant utility to demarcate a distinction between the physicalist notions of stimuli and the cognized colour domain. _It is fundamentally impossible to "predict" a cognition of colour from an analysis of discrete wattage measurement of visible electromagnetic radiation._ No "approximation" holds any veracity.
 
 # Why Consider a "Pictorial Depiction" as Separate from "As Measured" Electromagnetic Radiation?
 
