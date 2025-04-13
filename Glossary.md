@@ -90,6 +90,9 @@ It can be of significant utility however, to demarcate and separate the implicit
 ## [Picture Formation](https://github.com/sobotka/scise/wiki/Picture-Formation)
 Dedicated page [here](https://github.com/sobotka/scise/wiki/Picture-Formation).
 
+## [Prägnanz](https://dictionary.apa.org/pragnanz)
+One of the [Gestalt principles of organization](https://dictionary.apa.org/gestalt-principles-of-organization). It states that people tend to perceive forms as the simplest and most meaningful, stable, and complete structures that conditions permit. Also called law (or principle) of Prägnanz. [German: “terseness”]
+
 ## [Presentation](https://dictionary.apa.org/presentation)
 The way in which materials are set before an individual, often for the purpose of learning or understanding.
 
