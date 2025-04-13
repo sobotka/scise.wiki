@@ -6,7 +6,7 @@ The documents within this repository attempt to outline three previously undefin
 
 In order to adequately describe what the meaning of the above terms are, some surrounding terms and concepts are a prerequisite. [The Glossary](https://github.com/sobotka/scise/wiki/Glossary) gathers up some of these adjacent terms and concepts to flesh out a formal definition.
 
-A page dedicated to the differences between "Picture Formation" and "Colour Management" can [be found here](https://github.com/sobotka/scise/wiki/Picture-Formation-Versus-%22Colour-Management).
+A page dedicated to the differences between "Picture Formation" and "Colour Management" can [be found here](https://github.com/sobotka/scise/wiki/Picture-Formation-Versus-%22Colour-Management%22).
 
 ## Picture Formation
 The *creation* and *integration* of [distal stimuli](https://github.com/sobotka/scise/wiki/Glossary#distal-stimuli) within a stimuli specification [encoding](https://github.com/sobotka/scise/wiki/Glossary#encoding), to be [presented](#presented) as a uniquely transformed [distal stimuli](https://github.com/sobotka/scise/wiki/Glossary#distal-stimuli) object embedded in a broader [spatiotemporal](https://github.com/sobotka/scise/wiki/Glossary#spatiotemporal) [articulation](https://github.com/sobotka/scise/wiki/Glossary#articulation). Where:
