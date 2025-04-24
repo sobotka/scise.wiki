@@ -23,3 +23,7 @@ Ingredients that may be involved in a Picture Formation's recipe may include, bu
 * Generalized non-colourimetric biologically "visible" electromagnetic encodings such as spectral measurements.
 * Alternative energy encodings that may be uniquely invisible in the retinal stimuli sense. This may include topographical scalar measurements, invisible forms of electromagnetic radiation, kinetic energy scalar measurements, or some other wholly different data.
 * Etc.
+
+# Summary
+
+Pictorial formation is the encapsulation of the totality of the operations that create the picture's stimuli. The picture's stimuli are parsed and interpreted by the audience's cognitive heuristics to construct the pictorial space.
