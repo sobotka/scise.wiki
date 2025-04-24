@@ -66,6 +66,9 @@ A [conclusion](https://dictionary.apa.org/conclusion) deduced from an earlier pr
 ## [Intention](https://dictionary.apa.org/intention)
 Any directedness in one’s thoughts or behaviors, whether or not this involves conscious decision making.
 
+## [Invariance](https://dictionary.apa.org/invariance)
+In the theory of [ecological perception](https://dictionary.apa.org/ecological-perception), any property of an object that remains constant despite changes in the point of observation or surrounding conditions. The property of being unchanged by a [transformation](https://dictionary.apa.org/transformation).
+
 ## [Opaque](https://dictionary.apa.org/opaque)
 Unable to transmit light: neither transparent nor translucent.
 
